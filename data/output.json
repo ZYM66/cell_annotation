@@ -1,0 +1,68 @@
+{
+    "consensus": {
+        "2": "Macrophages",
+        "4": "Neutrophils",
+        "6": "Alveolar macrophages",
+        "9": "Lymphocytes",
+        "3": "Neutrophils",
+        "7": "Macrophages",
+        "1": "Neutrophils",
+        "8": "Endothelial cells",
+        "5": "Dendritic cells",
+        "0": "Alveolar type II cells"
+    },
+    "consensus_proportion": {
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "3": 1.0,
+        "7": 1.0,
+        "1": 1.0,
+        "8": 1.0,
+        "5": 1.0,
+        "0": 1.0
+    },
+    "entropy": {
+        "2": 0.0,
+        "4": 0.0,
+        "6": 0.0,
+        "9": 0.0,
+        "3": 0.0,
+        "7": 0.0,
+        "1": 0.0,
+        "8": 0.0,
+        "5": 0.0,
+        "0": 0.0
+    },
+    "controversial_clusters": [],
+    "resolved": {},
+    "model_annotations": {
+        "GLM-4-Flash-250414": {
+            "0": "Alveolar type II cells",
+            "1": "Neutrophils",
+            "2": "Macrophages",
+            "3": "Neutrophils",
+            "4": "Neutrophils",
+            "5": "Dendritic cells",
+            "6": "Alveolar macrophages",
+            "7": "Macrophages",
+            "8": "Endothelial cells",
+            "9": "Lymphocytes"
+        }
+    },
+    "discussion_logs": {},
+    "metadata": {
+        "timestamp": "2025-08-27 16:14:46",
+        "models": [
+            "GLM-4-Flash-250414",
+            "GLM-4-Flash-250414",
+            "GLM-4-Flash-250414"
+        ],
+        "species": "human",
+        "tissue": "lung",
+        "consensus_threshold": 0.7,
+        "entropy_threshold": 1.0,
+        "max_discussion_rounds": 3
+    }
+}
