@@ -1,0 +1,88 @@
+{
+    "consensus": {
+        "11": "Endothelial cell",
+        "3": "Immune cell",
+        "4": "Astrocyte",
+        "12": "Pericyte",
+        "14": "Vascular cell",
+        "1": "Oligodendrocyte",
+        "9": "Immune cell",
+        "6": "Oligodendrocyte precursor cell",
+        "13": "Microglia",
+        "0": "Astrocyte",
+        "10": "Pericyte",
+        "8": "Oligodendrocyte",
+        "2": "Microglia",
+        "5": "Endothelial cell",
+        "7": "Microglia"
+    },
+    "consensus_proportion": {
+        "11": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "12": 1.0,
+        "14": 1.0,
+        "1": 1.0,
+        "9": 1.0,
+        "6": 1.0,
+        "13": 1.0,
+        "0": 1.0,
+        "10": 1.0,
+        "8": 1.0,
+        "2": 1.0,
+        "5": 1.0,
+        "7": 1.0
+    },
+    "entropy": {
+        "11": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "12": 0.0,
+        "14": 0.0,
+        "1": 0.0,
+        "9": 0.0,
+        "6": 0.0,
+        "13": 0.0,
+        "0": 0.0,
+        "10": 0.0,
+        "8": 0.0,
+        "2": 0.0,
+        "5": 0.0,
+        "7": 0.0
+    },
+    "controversial_clusters": [],
+    "resolved": {},
+    "model_annotations": {
+        "GLM-4-Flash-250414": {
+            "0": "Astrocyte",
+            "1": "Oligodendrocyte",
+            "2": "Microglia",
+            "3": "Immune cell",
+            "4": "Astrocyte",
+            "5": "Endothelial cell",
+            "6": "Oligodendrocyte precursor cell",
+            "7": "Microglia",
+            "8": "Oligodendrocyte",
+            "9": "Immune cell",
+            "10": "Pericyte",
+            "11": "Endothelial cell",
+            "12": "Pericyte",
+            "13": "Microglia",
+            "14": "Vascular cell"
+        }
+    },
+    "discussion_logs": {},
+    "metadata": {
+        "timestamp": "2025-08-27 16:42:06",
+        "models": [
+            "GLM-4-Flash-250414",
+            "GLM-4-Flash-250414",
+            "GLM-4-Flash-250414"
+        ],
+        "species": "human",
+        "tissue": "cortex",
+        "consensus_threshold": 0.7,
+        "entropy_threshold": 1.0,
+        "max_discussion_rounds": 3
+    }
+}

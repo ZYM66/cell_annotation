@@ -1,3 +1,5 @@
 scanpy
 mllmcelltype[all]
 dotenv
+igraph
+leidenalg
